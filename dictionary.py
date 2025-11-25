@@ -1,45 +1,51 @@
 #dictionary
-#CURD
 
-#------>> Creat <<-------
-dict1={"name":"sunny","email":"ra@gmail","contact":"9926411031"}
-print(dict1)
-print(type(dict1))
-print( )
-#------->> Read <<--------
-#     1. read only key
-for i in dict1:
-	print(i)
-	print(dict1[i])
-	print( )
-print("=====================")
-print( )
+'''person={"name":"aman","city":"bhopal","age":"28"}
+print(person)
+print("city:", person["city"])
+print("====1=======")
 
-#    2. read only values
-for j in dict1.values():
-	print(j)
-print("=====================")
-print( )
+#add data
+data={"name":"rajvi"}
+data["marks"]=95
+print(data)
+print("========2=====")
 
-#    3.reading key values
-for i,j in dict1.items():
-	print(i)
-	print(j)
-print("=====================")
-print( )
-#-------->>update<<--------
-#     1.add new item
-dict1["city"]="bhopal"
-print(dict1)
-print("=====================")
-print( )
+#update data
+data["marks"]=85
+print(data)
+print("========3=====")
 
-#    2.change value
-'''dict1["name"]=input("enter new name :")
-print(dict1)
-print("=====================")
-print( )'''
+#delete 
+person.pop("age")
+print(person)
+print("========4=====")
 
 
-dict1.remove("name")
-print(dict1)
+#----->> add two list <<-------
+a=["name","age"]
+b=["rajvi","18"]
+c=dict(zip(a,b))
+print(c)
+
+#----->>add two dictionary <<--------
+ab={"a":"2","b":"5"}
+cd={"b":"4","c":"6"}
+ab.update(cd)'''
+
+
+
+
+#----->> H.W <<------
+students=[{"name":"rajvi","marks":{"english":83,"science":78}},{"name":"Aadarsh","marks":{"english":97,"science":62}}]
+total=students[0]["marks"]["english"]+students[0]["marks"]["science"]
+print("total of rajvi marks :" , total)
+print()
+total_1=students[1]["marks"]["english"]+students[1]["marks"]["science"]
+print("total of Aadarsh marks:" , total_1)
+print()
+per=(total*100)/200
+print("rajvi percentage :" ,per)
+print()
+per_1=(total_1*100)/200
+print("Aadarsh percentage :" ,per)
